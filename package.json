@@ -1,0 +1,28 @@
+{
+  "name": "knowledge-collector",
+  "version": "2.0.0",
+  "description": "Knowledge Collector — 通用知识管理技能，让所有龙虾都能收藏外部内容、搭建知识库、检索历史收藏、基于收藏二创",
+  "main": "SKILL.md",
+  "scripts": {
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "openclaw",
+    "skill",
+    "knowledge",
+    "collector",
+    "content",
+    "bookmark",
+    "library"
+  ],
+  "author": "来合火",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jiebao360/knowledge-collector.git"
+  },
+  "homepage": "https://github.com/jiebao360/knowledge-collector#readme",
+  "bugs": {
+    "url": "https://github.com/jiebao360/knowledge-collector/issues"
+  }
+}
